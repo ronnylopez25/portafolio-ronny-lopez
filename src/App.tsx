@@ -135,9 +135,11 @@ export default function App() {
       <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-[#050811]/85 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
           <a href="#inicio" className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 font-extrabold text-slate-950 text-sm shadow-md shadow-cyan-500/20">
-              RL
-            </div>
+            <img
+              src="/ronny-perfil.jpg"
+              alt="Ronny Yomergy López"
+              className="h-9 w-9 rounded-xl object-cover border border-cyan-400/50 shadow-md shadow-cyan-500/20"
+            />
             <div>
               <span className="font-extrabold tracking-tight text-white text-sm sm:text-base">Ronny López</span>
               <span className="hidden sm:inline-block ml-2 text-xs text-cyan-400 font-mono">
@@ -191,15 +193,33 @@ export default function App() {
               Disponible para Proyectos Freelance Rápidos y Empleo Remoto • Cobros USDT (Binance) / PayPal
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
-              Ronny López
-              <span className="block mt-2 bg-gradient-to-r from-cyan-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent text-2xl sm:text-4xl lg:text-[2.65rem]">
-                Desarrollador Web, PWAs y Aplicaciones Android (APK)
-              </span>
-            </h1>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-5 mb-5">
+              <div className="relative shrink-0 self-start">
+                <div className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-cyan-500 via-emerald-400 to-blue-500 opacity-70 blur-sm" />
+                <img
+                  src="/ronny-perfil.jpg"
+                  alt="Ronny Yomergy López — Desarrollador Full-Stack y Android"
+                  className="relative h-24 w-24 sm:h-28 sm:w-28 rounded-3xl object-cover border-2 border-cyan-300/60 bg-slate-100 shadow-2xl"
+                />
+                <span
+                  title="Disponible ahora"
+                  className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#050811]"
+                >
+                  <span className="h-3.5 w-3.5 rounded-full bg-emerald-400" />
+                </span>
+              </div>
+              <div>
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08]">
+                  Ronny Yomergy López
+                </h1>
+                <span className="block mt-2 bg-gradient-to-r from-cyan-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent text-xl sm:text-3xl lg:text-[2.15rem] font-extrabold">
+                  Desarrollador Web, PWAs y Aplicaciones Android (APK)
+                </span>
+              </div>
+            </div>
 
-            <p className="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Formación en <strong className="text-white">Ingeniería en Sistemas</strong> con aplicaciones reales en producción. Construyo{' '}
+            <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              Ingeniería en Sistemas (<strong className="text-white">UNEFA — 7° Semestre</strong>) y experiencia independiente desde <strong className="text-white">2021</strong> con aplicaciones reales en producción. Construyo{' '}
               <strong className="text-cyan-300">sistemas administrativos, tiendas/catálogos, plataformas Fintech, asistentes con IA (Gemini)</strong> y{' '}
               <strong className="text-emerald-300">convierto tu web o negocio en App Android (.APK)</strong> lista para vender.
             </p>
